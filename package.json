@@ -13,6 +13,7 @@
     "build:client": "cd client && npx vite build",
     "build:server": "cd server && npx tsc",
     "start": "node server/dist/index.js",
+    "stop": "lsof -ti:${PORT:-3001} | xargs kill 2>/dev/null && echo 'Stopped' || echo 'Not running'",
     "dev": "echo 'Run: cd server && pnpm dev  |  cd client && pnpm dev'"
   }
 }
