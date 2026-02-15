@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Playwright
+.playwright-mcp/
+
+# Test screenshots
+e2e-test-*.png
+
+# npm lockfile (using pnpm)
+package-lock.json
+
+# Internal docs
+CC_Agent_Teams_Architecture.md

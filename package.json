@@ -1,0 +1,18 @@
+{
+  "name": "agent-team-dashboard",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "build": "npm run build:shared && npm run build:client && npm run build:server",
+    "build:shared": "cd shared && npx tsc",
+    "build:client": "cd client && npx vite build",
+    "build:server": "cd server && npx tsc",
+    "start": "node server/dist/index.js",
+    "dev": "echo 'Run: cd server && pnpm dev  |  cd client && pnpm dev'"
+  }
+}
